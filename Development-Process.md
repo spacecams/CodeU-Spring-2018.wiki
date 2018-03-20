@@ -58,3 +58,9 @@ You'll be reviewing someone else's code, while your teammates will be reviewing 
 Someone leaves a comment on your code, asking you to change it.
 You make a change, commit it locally (git commit on the same branch) then push it. This will update the Pull Request.
 Respond in the Code Review thread that you have updated the Pull Request.
+
+## Merge and update the public site
+Make sure you update our public site after merging your code. You can run 
+```
+mvn appengine:update
+```
